@@ -1,3 +1,4 @@
 # Interface inventory 
 We hebben voor de interface inventory allemaal delen van onze websites bij elkaar te voegen zodat we van alles een keuze kunnen maken welke we willen gebruiken. Dit hebben we op Figma bij elkaar gevoegd: [Figma Link](https://www.figma.com/file/YYhRWz2fLnezRtim56ZySq/Buurtcampus?node-id=0%3A1&t=4OblMfu53HXyIcfG-0).
 Daarna zijn we begonnen met het maken van de living style-guide, hierbij hebben we van de verzamelde elementen een selectie gemaakt welke we willen gebruiken en dit in html en css neergezet. 
+Het eindresultaat is op de github te vinden van Tolga1999 onder de repository: look-and-feel-living-styleguide.
